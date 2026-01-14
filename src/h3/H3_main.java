@@ -4,11 +4,7 @@ import java.util.Arrays;
 
 public class H3_main {
     public static void main(String[] args) {
-        int[] test = new int[]{7, 5, 2, 1, 3, 5,9,7,67,754,7557,97};
 
-        for (int i = 0; i < test.length; i++) {
-            System.out.print("[" + mergeSort(test)[i] + "] ");
-        }
     }
 
     public static int[] mergeSort(int[] a) {

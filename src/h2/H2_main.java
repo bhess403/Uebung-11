@@ -4,7 +4,7 @@ public class H2_main {
     static int[] globarray = new int[1000];
 
     public static void main(String[] args) {
-        benchmark(45);
+
     }
 
     public static void benchmark(int n) {
